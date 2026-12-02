@@ -157,21 +157,21 @@ ul.task-list li input[type="checkbox"] {
 <li class="proj">
 <h2 class="proj-title">Price Path Embeddings in a Hang Seng Index Portfolio</h2>
 <p class="proj-meta"><span class="proj-date">Aug 2026</span><span class="sep">·</span><span class="kind kind-independent">Independent</span><span class="sep">·</span><span class="proj-rev">first version Nov 2024</span></p>
-<p class="proj-finding">This project utilizes PCA and LSTM variational autoencoder (VAE) embeddings of each stock's past year to forecast returns for a long-only HSI portfolio. Listed HSI derivatives are incorporated through delta-hedged short calls and a conditional put-spread collar. While the return forecast is statistically significant, it primarily captures past-year momentum. The VAE performs similarly to PCA, and the portfolio's advantage over the HSI total return is not statistically significant.</p>
+<p class="proj-finding">This project employs principal component analysis (PCA) and LSTM variational autoencoder (VAE) embeddings of each stock's past year to forecast returns for a long-only HSI portfolio. Listed HSI derivatives are incorporated through delta-hedged short calls and a conditional put-spread collar. While the return forecast is statistically significant, it primarily captures past-year momentum. The VAE performs similarly to PCA, and the portfolio's excess return over the HSI total return is not statistically significant.</p>
 <p class="proj-links"><a class="btn" href="https://softpandaa.github.io/hsi-path-embeddings/report.pdf">Report (PDF)<span class="vh"> of Price Path Embeddings in a Hang Seng Index Portfolio, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/hsi-path-embeddings">Code<span class="vh"> for Price Path Embeddings in a Hang Seng Index Portfolio, opens in a new tab</span></a></p>
 </li>
 
 <li class="proj">
 <h2 class="proj-title">Multi-Asset Quanto Pricing via C++ and Python Interface</h2>
 <p class="proj-meta"><span class="proj-date">Apr 2026</span><span class="sep">·</span><span class="kind kind-course">Group course project</span><span class="sep">·</span><span class="proj-detail">QFGB 8960, Fordham, with Alex Wong</span></p>
-<p class="proj-finding">We extend qflib, a C++ library with a Python interface, to price European quanto options in closed form, by Monte Carlo simulation and by a finite-difference PDE scheme. Since the asset–FX correlation enters through the drift, a higher correlation raises call prices and lowers put prices. Quanto basket calls and worst-of digital calls, priced by Monte Carlo, both become more expensive as the assets become more correlated.</p>
+<p class="proj-finding">We extend qflib, a C++ library with a Python interface, to price European quanto options in closed form, by Monte Carlo simulation and by a finite-difference partial differential equation (PDE) scheme. Since the asset–FX correlation enters through the drift, a higher correlation raises call prices and lowers put prices. Quanto basket calls and worst-of digital calls, priced by Monte Carlo, both become more expensive as the assets become more correlated.</p>
 <p class="proj-links"><a class="btn" href="https://softpandaa.github.io/qflib-quanto/report.pdf">Report (PDF)<span class="vh"> of Multi-Asset Quanto Pricing via C++ and Python Interface, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/qflib-quanto">Code<span class="vh"> for Multi-Asset Quanto Pricing via C++ and Python Interface, opens in a new tab</span></a></p>
 </li>
 
 <li class="proj">
 <h2 class="proj-title">Knowledge Graphs of Bank Volatility in the COVID-19 Crisis</h2>
 <p class="proj-meta"><span class="proj-date">Mar 2026</span><span class="sep">·</span><span class="kind kind-course">Course project</span><span class="sep">·</span><span class="proj-detail">QFGB 890P, Fordham</span></p>
-<p class="proj-finding">Building on the knowledge graph approach of Chen and Zhang (2024), this study investigates whether the volatilities of 70 US-listed banks were more interconnected during the COVID-19 crisis than in non-crisis periods. Edges among the 25 largest of them are established when the graphical lasso partial correlation surpasses a uniform threshold. The crisis network is denser than the non-crisis network only at low partial correlations. Above a cutoff of 0.040, the non-crisis network becomes denser.</p>
+<p class="proj-finding">Building on the knowledge graph approach of Chen and Zhang (2024), this study investigates whether the volatilities of 70 US-listed banks were more interconnected during the COVID-19 crisis than in non-crisis periods. Connections among the 25 largest banks are defined when the graphical lasso partial correlation exceeds a uniform threshold. The crisis network is denser than the non-crisis network only at low partial correlations. Above a cutoff of 0.040, the non-crisis network becomes denser.</p>
 <p class="proj-links"><a class="btn" href="https://softpandaa.github.io/bank-vol-knowledge-graph/report.pdf">Report (PDF)<span class="vh"> of Knowledge Graphs of Bank Volatility in the COVID-19 Crisis, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/bank-vol-knowledge-graph">Code<span class="vh"> for Knowledge Graphs of Bank Volatility in the COVID-19 Crisis, opens in a new tab</span></a></p>
 </li>
 
@@ -185,7 +185,7 @@ ul.task-list li input[type="checkbox"] {
 <li class="proj">
 <h2 class="proj-title">Do Trump's Tweets Spur Market Volatility?</h2>
 <p class="proj-meta"><span class="proj-date">Aug 2024</span><span class="sep">·</span><span class="kind kind-independent">Independent</span></p>
-<p class="proj-finding">From January 2016 to January 2021, this study measures the daily association between Donald Trump's tweets and the CBOE Volatility Index (VIX). Each tweet is assigned a topic with BERTopic and scored for sentiment with VADER, and regressions relate the daily log change in the VIX around each tweet session to an indicator of extreme sentiment and to the number of tweets on each topic. Only a few of the 19 topics have significant coefficients. Tweets on election fraud carry negative ones, as the VIX fell after the November 2020 election, while neither the coronavirus nor the China trade topic is significant at the 5% level at any horizon. Most coronavirus tweets came after the VIX had peaked in March 2020, consistent with tweets that comment on news rather than create it.</p>
+<p class="proj-finding">From January 2016 to January 2021, this study measures the daily association between Donald Trump's tweets and the CBOE Volatility Index (VIX). Each tweet is assigned a topic with BERTopic and scored for sentiment with VADER. Regressions relate the daily log change in the VIX around each tweet session to an indicator of extreme sentiment and to the number of tweets on each topic. Only a few of the 19 topics have significant coefficients. Tweets on election fraud carry negative ones, as the VIX fell after the November 2020 election, while neither the coronavirus nor the China trade topic is significant at the 5% level at any horizon. Most coronavirus tweets came after the VIX had peaked in March 2020, consistent with tweets that comment on news rather than create it.</p>
 <p class="proj-links"><a class="btn" href="https://softpandaa.github.io/trump-tweets-volatility/report.pdf">Report (PDF)<span class="vh"> of Do Trump's Tweets Spur Market Volatility?, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/trump-tweets-volatility">Code<span class="vh"> for Do Trump's Tweets Spur Market Volatility?, opens in a new tab</span></a></p>
 </li>
 
@@ -220,7 +220,7 @@ ul.task-list li input[type="checkbox"] {
 <li class="proj">
 <h2 class="proj-title">Principal Components of US Sector Prices and Macroeconomic Data</h2>
 <p class="proj-meta"><span class="proj-date">Dec 2023</span><span class="sep">·</span><span class="kind kind-course">Group course project</span><span class="sep">·</span><span class="proj-detail">RMSC 4002, CUHK, six members</span></p>
-<p class="proj-finding">We apply principal component analysis to determine how many components effectively summarize 10 monthly US macroeconomic indicators and the prices of the 11 Select Sector SPDR ETFs. For each dataset, two principal components suffice: the first macroeconomic component captures inflation moving with consumption and the second captures wage growth relative to production, while the sector components reflect a broad market factor and an energy-specific factor. We then regress daily S&amp;P 500 log returns on the same-day sector return components from June 2018 to November 2023. The two-component model explains 97.14% of in-sample return variance and outperforms a single-component approach in the testing period.</p>
+<p class="proj-finding">We apply principal component analysis to determine how many components effectively summarize 10 monthly US macroeconomic indicators and the prices of the 11 Select Sector SPDR ETFs. For each dataset, two principal components suffice: the first macroeconomic component captures inflation moving with consumption and the second captures wage growth relative to production. The sector components reflect a broad market factor and an energy-specific factor. We then regress daily S&amp;P 500 log returns on the same-day sector return components from June 2018 to November 2023. The two-component model explains 97.14% of in-sample return variance and outperforms a single-component approach in the testing period.</p>
 <p class="proj-links"><a class="btn" href="https://softpandaa.github.io/sector-macro-pca/report.pdf">Report (PDF)<span class="vh"> of Principal Components of US Sector Prices and Macroeconomic Data, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/sector-macro-pca">Code<span class="vh"> for Principal Components of US Sector Prices and Macroeconomic Data, opens in a new tab</span></a></p>
 </li>
 
@@ -240,7 +240,7 @@ ul.task-list li input[type="checkbox"] {
 </main>
 <footer class="site-footer">
   <div class="wrap footer-row">
-    <span>Last updated November 12, 2026</span>
+    <span>Last updated December 1, 2026</span>
   </div>
 </footer>
 <script>
