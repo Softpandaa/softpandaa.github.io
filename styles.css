@@ -131,9 +131,9 @@ main.page { padding-block: 3rem 0; }
 .vol { display: grid; gap: 0.2rem; min-width: 0; padding-block: 1rem; border-top: 1px solid var(--rule); }
 .vol:first-child { border-top: 0; padding-top: 0; }
 .vol > h3 { font-size: 1.1rem; line-height: 1.3; }
-.vol > p:not(:last-child) { color: var(--ink-2); font-size: 0.95rem; }
-.vol-link { font-size: 0.85rem; }
-.vol-link.is-off { color: var(--muted); }
+.vol > p { color: var(--ink-2); font-size: 0.95rem; }
+.vol > h3 a { text-decoration-color: var(--rule); }
+.vol > h3 a:hover { text-decoration-color: currentColor; }
 .vol.planned > h3 { color: var(--ink-2); font-weight: 500; }
 .diagram-key { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.25rem; margin-top: 0.75rem; font-size: 0.8rem; color: var(--ink-2); }
 .key { display: inline-flex; align-items: center; gap: 0.4rem; }
