@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Study notes by Samson Lam in mathematics, statistics and quantitative finance, organized by topic.">
+<meta name="description" content="Notes by Samson Lam on research topics in financial econometrics and statistics, with study notes in mathematics, statistics and quantitative finance.">
 
 <title>Notes</title>
 <style>
@@ -39,10 +39,10 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Notes">
-<meta property="og:description" content="Study notes by Samson Lam in mathematics, statistics and quantitative finance, organized by topic.">
+<meta property="og:description" content="Notes by Samson Lam on research topics in financial econometrics and statistics, with study notes in mathematics, statistics and quantitative finance.">
 <meta property="og:site_name" content="Samson Lam">
 <meta name="twitter:title" content="Notes">
-<meta name="twitter:description" content="Study notes by Samson Lam in mathematics, statistics and quantitative finance, organized by topic.">
+<meta name="twitter:description" content="Notes by Samson Lam on research topics in financial econometrics and statistics, with study notes in mathematics, statistics and quantitative finance.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -77,7 +77,60 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="notes" class="page-head">
 <h1>Notes</h1>
+<p><span class="jump"><a href="#topics">Research topics</a> <a href="#volumes">Volumes</a></span></p>
 </section>
+<div id="topics" class="block">
+<h2 id="research-topics-pdf">Research Topics (PDF)</h2>
+<p>Notes on research topics in financial econometrics and statistics, written from the literature. Each note studies one question and includes proofs and open problems.</p>
+<div class="vol-list">
+<section id="estimation-with-a-wrong-or-incomplete-model" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Estimation-with-a-Wrong-or-Incomplete-Model.pdf" aria-label="Estimation with a Wrong or Incomplete Model (PDF), opens in a new tab">Estimation with a Wrong or Incomplete Model</a></h3>
+<p>When the likelihood is misspecified, the moment conditions fail or the criterion contains a first-step estimate, an estimator can still converge, but its limit and variance may change. This note derives both for quasi-maximum likelihood, the generalized method of moments and two-step estimators.</p>
+</section>
+<section id="long-memory-processes" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Long-Memory-Processes.pdf" aria-label="Long-Memory Processes (PDF), opens in a new tab">Long-Memory Processes</a></h3>
+<p>Structural breaks and regime changes can look like long memory in the autocorrelations of a series. This note studies how the memory parameter is defined and estimated, which tests separate the two and when a break stays hidden.</p>
+</section>
+<section id="hidden-markov-and-regime-switching-models" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Hidden-Markov-and-Regime-Switching-Models.pdf" aria-label="Hidden Markov and Regime-Switching Models (PDF), opens in a new tab">Hidden Markov and Regime-Switching Models</a></h3>
+<p>With a known number of regimes, maximum likelihood is consistent and asymptotically normal under regularity conditions. With an unknown number, the usual likelihood ratio test fails. The note explains why and studies valid tests and ways to estimate the number.</p>
+</section>
+<section id="garch-and-exponential-type-garch-models" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/GARCH-and-Exponential-Type-GARCH-Models.pdf" aria-label="GARCH and Exponential-Type GARCH Models (PDF), opens in a new tab">GARCH and Exponential-Type GARCH Models</a></h3>
+<p>GARCH is compared with log-GARCH, EGARCH and score-driven EGARCH. Modeling the log variance keeps it positive without sign constraints. The cost is a harder estimation theory for EGARCH, where the volatility may not be recoverable from past returns.</p>
+</section>
+<section id="tempered-stable-lévy-models-and-option-prices" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Tempered-Stable-Levy-Models-and-Option-Prices.pdf" aria-label="Tempered Stable Lévy Models and Option Prices (PDF), opens in a new tab">Tempered Stable Lévy Models and Option Prices</a></h3>
+<p>A Lévy process is described by one function, its characteristic exponent. This note studies what the exponent determines about jumps, pricing measures and option prices, and reviews evidence from index options that one exponent does not fit all maturities.</p>
+</section>
+<section id="particle-filtering-and-sequential-monte-carlo" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Particle-Filtering-and-Sequential-Monte-Carlo.pdf" aria-label="Particle Filtering and Sequential Monte Carlo (PDF), opens in a new tab">Particle Filtering and Sequential Monte Carlo</a></h3>
+<p>Particle filters estimate the likelihood of a state-space model by simulation. The estimate is unbiased for any number of particles, so a sampler built on it can still target the exact posterior. The approximation error affects only its speed.</p>
+</section>
+<section id="marginal-likelihood-and-bayesian-model-choice" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Marginal-Likelihood-and-Bayesian-Model-Choice.pdf" aria-label="Marginal Likelihood and Bayesian Model Choice (PDF), opens in a new tab">Marginal Likelihood and Bayesian Model Choice</a></h3>
+<p>A large Bayes factor can reflect a better model, the prior, Monte Carlo error or a set of models that are all wrong. This note studies how to recognize each case, how to compute the marginal likelihood and how it differs from cross-validation.</p>
+</section>
+<section id="prediction-theory-and-spectral-estimation-of-stationary-processes" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Prediction-Theory-and-Spectral-Estimation.pdf" aria-label="Prediction Theory and Spectral Estimation of Stationary Processes (PDF), opens in a new tab">Prediction Theory and Spectral Estimation of Stationary Processes</a></h3>
+<p>The error of a linear forecast consists of a limit set by the spectral density, a loss from using a finite past and a loss from estimating the weights. Results include a confidence interval for the limit and conditions under which long autoregressions attain the minimax rate.</p>
+</section>
+<section id="forecast-evaluation-and-data-snooping" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Forecast-Evaluation-and-Data-Snooping.pdf" aria-label="Forecast Evaluation and Data Snooping (PDF), opens in a new tab">Forecast Evaluation and Data Snooping</a></h3>
+<p>A smaller average error can mislead when the target is noisy, the parameters are estimated or many models were tried. This note sets out when one forecast can be called better than another, from the Diebold–Mariano test to the reality check.</p>
+</section>
+<section id="tests-of-the-random-walk-hypothesis" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Tests-of-the-Random-Walk-Hypothesis.pdf" aria-label="Tests of the Random-Walk Hypothesis (PDF), opens in a new tab">Tests of the Random-Walk Hypothesis</a></h3>
+<p>Tests of the same returns can disagree because their null hypotheses differ, from independent and identically distributed returns to uncorrelated returns. Each test is matched with the hypothesis it rejects and the alternatives it can detect.</p>
+</section>
+<section id="connectedness-from-variance-decompositions-and-its-identification" class="vol">
+<h3><a href="https://softpandaa.github.io/quant-topics-notes/notes/Connectedness-from-Variance-Decompositions.pdf" aria-label="Connectedness from Variance Decompositions and Its Identification (PDF), opens in a new tab">Connectedness from Variance Decompositions and Its Identification</a></h3>
+<p>Connectedness tables from vector autoregressions have been read as measures of how shocks spread between markets. The tables measure co-movement, and evidence of transmission requires further assumptions, such as an external instrument.</p>
+</section>
+</div>
+</div>
+<div id="volumes" class="block">
+<h2 id="volumes-pdf">Volumes (PDF)</h2>
 <div class="diagram diagram-lead">
 <svg id="roadmap-svg" role="img" aria-label="Roadmap of the volumes" viewbox="0 0 397.7 636.8" width="100%" style="max-width: 34rem" xmlns="http://www.w3.org/2000/svg">
 <defs><marker id="rm-arrow" viewbox="0 0 8 8" refx="7" refy="4" markerwidth="6" markerheight="6" orient="auto-start-reverse"><path d="M0 0.8 L8 4 L0 7.2 L2 4 z" fill="var(--diagram-edge)"></path></marker></defs>
@@ -192,8 +245,6 @@ ul.task-list li input[type="checkbox"] {
 <ul class="vh"><li>Preliminaries I-A: Mathematics leads to Preliminaries I-B: Mathematics</li><li>Preliminaries I-B: Mathematics leads to Preliminaries II: Probability and Statistics; Measure and Integration</li><li>Preliminaries II: Probability and Statistics leads to Algorithms; Financial Markets and Trading</li><li>Measure and Integration leads to Metric Spaces and Functional Analysis</li><li>Metric Spaces and Functional Analysis leads to Complex Analysis</li><li>Complex Analysis leads to Fourier Analysis</li><li>Fourier Analysis leads to Ordinary Differential Equations; Algorithms</li><li>Ordinary Differential Equations leads to Partial Differential Equations</li><li>Partial Differential Equations leads to Numerical Analysis</li><li>Numerical Analysis leads to Convex Optimization; Markov Chains and Poisson Processes</li><li>Algorithms leads to Linear Programming, Networks and Games; Markov Chains and Poisson Processes</li><li>Linear Programming, Networks and Games leads to Convex Optimization</li><li>Convex Optimization leads to Regression and Nonparametric Statistics</li><li>Markov Chains and Poisson Processes leads to Martingales and Stochastic Calculus</li><li>Martingales and Stochastic Calculus leads to Regression and Nonparametric Statistics</li><li>Regression and Nonparametric Statistics leads to Bayesian Statistics and Monte Carlo</li><li>Bayesian Statistics and Monte Carlo leads to Time Series</li><li>Time Series leads to Machine Learning</li><li>Machine Learning leads to Investments and Asset Management; Derivatives</li><li>Financial Markets and Trading leads to Investments and Asset Management; Derivatives</li><li>Investments and Asset Management leads to Corporate Finance; Fixed Income and Interest Rates</li><li>Corporate Finance leads to Credit Risk</li><li>Derivatives leads to Fixed Income and Interest Rates</li><li>Fixed Income and Interest Rates leads to Credit Risk</li><li>Credit Risk leads to Risk Management and Insurance</li><li>Risk Management and Insurance leads to Mortgage-Backed Securities and Structured Finance</li><li>Risk Management and Insurance leads back to Convex Optimization</li></ul>
 <p><span class="diagram-key"><span class="key key-math">Mathematics and statistics</span> <span class="key key-fin">Finance</span></span></p>
 </div>
-<div id="volumes" class="block">
-<h2 id="volumes-pdf">Volumes (PDF)</h2>
 <div class="vol-list">
 <section id="preliminaries-i-a-mathematics" class="vol">
 <h3><a href="https://softpandaa.github.io/quant-notes/notes/Prelim-I-A-Mathematics.pdf" aria-label="Preliminaries I-A: Mathematics (PDF), opens in a new tab">Preliminaries I-A: Mathematics</a></h3>
@@ -312,7 +363,7 @@ ul.task-list li input[type="checkbox"] {
 </main>
 <footer class="site-footer">
   <div class="wrap footer-row">
-    <span>Last updated December 23, 2026</span>
+    <span>Last updated December 25, 2026</span>
   </div>
 </footer>
 <script>

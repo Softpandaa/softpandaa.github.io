@@ -127,6 +127,7 @@ main.page { padding-block: 3rem 0; }
 .diagram { overflow-x: auto; }
 .diagram-lead { padding-block: 0.5rem 1rem; }
 .diagram svg { display: block; margin-inline: auto; }
+.jump { display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; font-size: 0.95rem; }   #topics > p { color: var(--ink-2); margin: 0 0 1.75rem; }
 .vol-list { display: grid; }
 .vol { display: grid; gap: 0.2rem; min-width: 0; padding-block: 1rem; border-top: 1px solid var(--rule); }
 .vol:first-child { border-top: 0; padding-top: 0; }
