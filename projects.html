@@ -43,9 +43,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-id','listing-title','listing-date','listing-type','listing-summary','listing-repo','listing-report','listing-label','listing-revised','listing-detail',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-id','listing-title','listing-date','listing-type','listing-detail','listing-summary','listing-repo','listing-report','listing-label','listing-revised',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: ["listing-id","listing-title","listing-date","listing-type","listing-summary","listing-repo","listing-report","listing-label","listing-revised","listing-detail"],
+      searchColumns: ["listing-id","listing-title","listing-date","listing-type","listing-detail","listing-summary","listing-repo","listing-report","listing-label","listing-revised"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -113,6 +113,13 @@ ul.task-list li input[type="checkbox"] {
 <ol class="proj-list">
 
 <li class="proj">
+<h2 class="proj-title">Sparse Error-Correction Graphs for Generalized Pairs Trading</h2>
+<p class="proj-meta"><span class="proj-date">Dec 2026</span><span class="sep">·</span><span class="kind kind-course">Group course project</span><span class="sep">·</span><span class="proj-detail">QFGB 890H, Fordham, with Alex Wong</span></p>
+<p class="proj-finding">Pairs trading assumes that relations found in one period persist in the next. We test this for S&amp;P 500 stocks from 2013 to 2026, with relations learned jointly as a sparse graph in an error-correction model of daily log prices. Out of sample, portfolios that hold each stock against its graph neighbors revert significantly faster than portfolios with random neighbors, with a half-life of 37.3 against 43.7 days. They do not differ significantly from distance pairs. Under one simple trading rule, they earn 0.61% a year after costs, which is not significantly different from zero.</p>
+<p class="proj-links"><a class="btn" href="https://softpandaa.github.io/graph-pairs-trading/report.pdf">Report (PDF)<span class="vh"> of Sparse Error-Correction Graphs for Generalized Pairs Trading, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/graph-pairs-trading">Code<span class="vh"> for Sparse Error-Correction Graphs for Generalized Pairs Trading, opens in a new tab</span></a></p>
+</li>
+
+<li class="proj">
 <h2 class="proj-title">Efficiency Loss of Sequential Quasi-Maximum Likelihood Estimation in the AR(p)-EGARCH(1,1) Model</h2>
 <p class="proj-meta"><span class="proj-date">Oct 2026</span><span class="sep">·</span><span class="kind kind-independent">Independent</span></p>
 <p class="proj-finding">Sequential estimation of an autoregressive mean and an EGARCH variance is common in applications, but the block diagonality of the information matrix that justifies it for GARCH errors fails for EGARCH. For symmetric innovations, this study derives which parameters lose efficiency relative to joint Gaussian quasi-maximum likelihood estimation. Without a leverage effect, the only variance parameter that can lose efficiency is the coefficient on the lagged innovation. With leverage, the loss is largest for the mean log variance, whose asymptotic variance rises by about 15% in the base simulation design and by 17% to 21% at the S&amp;P 500 estimate. A three-step estimator recovers most of the efficiency for the mean parameters.</p>
@@ -141,6 +148,13 @@ ul.task-list li input[type="checkbox"] {
 </li>
 
 <li class="proj">
+<h2 class="proj-title">How Does the Strike Determine the Risk of an Inverse IO?</h2>
+<p class="proj-meta"><span class="proj-date">Dec 2026</span><span class="sep">·</span><span class="kind kind-course">Course project</span><span class="sep">·</span><span class="proj-detail">QFGB 890X, Fordham</span></p>
+<p class="proj-finding">When rates fall, an inverse interest-only security (inverse IO) earns a higher coupon on a balance that shrinks faster through prepayment. This project examines how the strike, the level of SOFR above which the coupon is zero, determines the balance between the two. Under a LIBOR market model calibrated to SOFR futures options and swaptions, the coupon effect exceeds the prepayment effect at every strike from 3% to 6%, so duration stays positive. As the strike rises, the main exposure shifts from volatility to interest rates. The size of these effects depends on the assumed prepayment model.</p>
+<p class="proj-links"><a class="btn" href="https://softpandaa.github.io/inverse-io-strike-risk/report.pdf">Report (PDF)<span class="vh"> of How Does the Strike Determine the Risk of an Inverse IO?, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/inverse-io-strike-risk">Code<span class="vh"> for How Does the Strike Determine the Risk of an Inverse IO?, opens in a new tab</span></a></p>
+</li>
+
+<li class="proj">
 <h2 class="proj-title">Did Liquidity Govern Stablecoin Peg Pass-Through? Evidence from the March 2023 USDC Depeg</h2>
 <p class="proj-meta"><span class="proj-date">Jul 2026</span><span class="sep">·</span><span class="kind kind-independent">Independent</span><span class="sep">·</span><span class="proj-rev">first version Feb 2026</span></p>
 <p class="proj-finding">Using 1-minute Binance.US prices, this study asks whether liquidity governed how peg stress passed through to the stablecoin price of Bitcoin in the March 2023 USDC depeg. It splits the cross-currency basis of USDT and USDC into a peg deviation and a triangular arbitrage deviation. Liquidity did not measurably govern the pass-through. Triangular arbitrage remained effective through the crisis, and the stress that reached the stablecoin price of Bitcoin was the peg deviation itself. (A revision of an IAQF 2026 Student Competition entry.)</p>
@@ -159,6 +173,13 @@ ul.task-list li input[type="checkbox"] {
 <p class="proj-meta"><span class="proj-date">Aug 2026</span><span class="sep">·</span><span class="kind kind-independent">Independent</span><span class="sep">·</span><span class="proj-rev">first version Nov 2024</span></p>
 <p class="proj-finding">This project uses principal component analysis (PCA) and LSTM variational autoencoder (VAE) embeddings of each stock's past year to forecast returns for a long-only Hang Seng Index (HSI) portfolio. Listed HSI derivatives are incorporated through delta-hedged short calls and a conditional put-spread collar. While the return forecast is statistically significant, it primarily reflects past-year momentum. The VAE performs similarly to PCA because the standardized return path behaves like a random walk. The portfolio's excess return over the HSI total return is not statistically significant.</p>
 <p class="proj-links"><a class="btn" href="https://softpandaa.github.io/hsi-path-embeddings/report.pdf">Report (PDF)<span class="vh"> of Price Path Embeddings in a Hang Seng Index Portfolio, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/hsi-path-embeddings">Code<span class="vh"> for Price Path Embeddings in a Hang Seng Index Portfolio, opens in a new tab</span></a></p>
+</li>
+
+<li class="proj">
+<h2 class="proj-title">Option-Adjusted Spread and Interest Rate Risk of an Agency MBS under the LIBOR Market Model</h2>
+<p class="proj-meta"><span class="proj-date">Nov 2026</span><span class="sep">·</span><span class="kind kind-course">Course project</span><span class="sep">·</span><span class="proj-detail">QFGB 890X, Fordham</span></p>
+<p class="proj-finding">This project builds the option-adjusted spread (OAS) of a 30-year agency pass-through from SOFR market quotes and measures how prepayment changes its interest rate risk. A three-factor LIBOR market model is calibrated to SOFR futures options and swaptions as of August 2026. At an assumed price of 100, the OAS is 101 basis points. Prepayment lowers the dollar value of a basis point by 53%, because principal is returned early, and turns convexity from 198 to −61, because it accelerates when rates fall. The size of these effects depends on the assumed prepayment parameters.</p>
+<p class="proj-links"><a class="btn" href="https://softpandaa.github.io/agency-mbs-oas/report.pdf">Report (PDF)<span class="vh"> of Option-Adjusted Spread and Interest Rate Risk of an Agency MBS under the LIBOR Market Model, opens in a new tab</span></a><a class="btn" href="https://github.com/Softpandaa/agency-mbs-oas">Code<span class="vh"> for Option-Adjusted Spread and Interest Rate Risk of an Agency MBS under the LIBOR Market Model, opens in a new tab</span></a></p>
 </li>
 
 <li class="proj">
@@ -240,7 +261,7 @@ ul.task-list li input[type="checkbox"] {
 </main>
 <footer class="site-footer">
   <div class="wrap footer-row">
-    <span>Last updated December 28, 2026</span>
+    <span>Last updated December 29, 2026</span>
   </div>
 </footer>
 <script>
